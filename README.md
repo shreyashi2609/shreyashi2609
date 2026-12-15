@@ -3,72 +3,72 @@
 <img src="https://capsule-render.vercel.app/api?type=soft&color=0D1117&text=SHREYASHI%20SRIVASTAVA&fontSize=50&fontAlignY=40&fontColor=4ECDC4&animation=fadeIn&height=150" alt="Header" />
 
 ### 🚀 Computer Engineering @ NMIMS Mumbai
-**Aspiring Software Developer | AI/ML Enthusiast**
+**Backend & Security Engineer | Published Researcher | Indie Game Dev**
 
 ---
 
 ## 🛠️ Technical Arsenal
 
-**Core Languages**
+**Languages & Databases**
 <br />
-<img src="https://skillicons.dev/icons?i=cpp,python,java,html,css,sql&theme=dark" />
+<img src="https://skillicons.dev" />
 
 <br />
 
-**Frameworks & Infrastructure**
+**Backend, Security & DevOps**
 <br />
-<img src="https://skillicons.dev/icons?i=react,tailwind,postgres,supabase,docker,git&theme=dark" />
+<img src="https://skillicons.dev" />
 
 ---
 
-## 🌟 Featured Projects
+## 🌟 Featured Projects & Releases
 
 <table width="100%">
   <tr>
     <td width="50%" align="center">
-      <h3>🏥 Arogya Map</h3>
-      <p>MedTech microservice using <b>FHIR</b> & ABHA OAuth 2.0</p>
-      <code>Python</code> • <code>Docker</code>
+      <h3>🛡️ Watchtower</h3>
+      <p>Async log ingestion pipeline & <b>Wazuh SIEM</b> detection engine with custom MITRE ATT&CK rules</p>
+      <code>Python</code> • <code>FastAPI</code> • <code>PostgreSQL</code> • <code>Docker</code>
     </td>
     <td width="50%" align="center">
-      <h3>🌾 Agro Snap</h3>
-      <p><b>GenAI</b> platform for instant agricultural diagnostics</p>
-      <code>Python</code> • <code>AI</code>
+      <h3>⚡ Verdict</h3>
+      <p>Async <b>IOC enrichment</b> & incident triage API with SPF/DKIM/DMARC checks & SSRF hardening</p>
+      <code>FastAPI</code> • <code>Redis</code> • <code>AsyncIO</code> • <code>Pytest</code>
     </td>
   </tr>
   <tr>
     <td width="50%" align="center">
-      <h3>👨‍👩‍👧‍👦 Aegis Link</h3>
-      <p>Family health dashboard with telemedicine sync</p>
-      <code>React</code> • <code>Supabase</code>
+      <h3>🏥 <a href="https://github.com">Arogya Map</a></h3>
+      <p>MedTech microservice mapping 500+ AYUSH terms to ICD-11 via <b>FHIR</b> & ABHA OAuth 2.0</p>
+      <code>Python</code> • <code>Docker</code> • <code>FHIR</code> • <code>OAuth 2.0</code>
     </td>
     <td width="50%" align="center">
-      <h3>♻️ Waste Segregator</h3>
-      <p>Automated waste classification via <b>Computer Vision</b></p>
-      <code>Python</code> • <code>APIs</code>
+      <h3>🗿 <a href="https://itch.io">Statue</a></h3>
+      <p>Independently designed, built, and published horror game on <b>itch.io</b></p>
+      <code>Unity</code> • <code>C#</code> • <code>Game Design</code>
     </td>
   </tr>
 </table>
 
 ---
 
-## 🏢 Leadership & Impact
+## 🔬 Research & Leadership
 
-> **Subhead of Technicals** | IEEE Computer Society, MPSTME
+> 📄 **Published Student Researcher** | *Journal of Materials Engineering and Performance (Springer JMEP)* — [Read Paper](https://springer.com)
 > <br />
-> **R&D Executive** | Microsoft Students Club, MPSTME
+> 🏛️ **Secretary** | IEEE Computer Society, MPSTME *(Previously Subhead of Technicals)*
 > <br />
-> **Event Operations** | Google Developer Student Club (2024-2025)
+> 💡 **R&D Executive** | Microsoft Students Club, MPSTME
 
 ---
 
-## 📊 Proficiency Overview
+## 📊 Engineering Focus
 
-| Domain | Focus Area |
+| Domain | Stack & Practices |
 | :--- | :--- |
-| **Programming** | C++, Python, Java |
-| **Data & Cloud** | SQL, PostgreSQL, Supabase |
-| **Web Dev** | React, Tailwind, HTML/CSS |
+| **Backend & Async** | Python, FastAPI, AsyncIO, asyncpg, PostgreSQL, Redis, Pytest |
+| **Security Engineering** | Wazuh SIEM, MITRE ATT&CK, IOC Enrichment, SSRF/ReDoS Hardening, HMAC |
+| **Infrastructure & Dev** | Docker, Docker Compose, Linux, Git, CI/CD, Unity (C#) |
 
 ---
 
@@ -80,6 +80,10 @@
 &nbsp;
 <a href="https://linkedin.com/in/shreyashi-srivastava-61443b31a">
   <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+&nbsp;
+<a href="https://itch.io">
+  <img src="https://shields.io" />
 </a>
 
 <br />
