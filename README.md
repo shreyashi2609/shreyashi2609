@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=soft&color=0D1117&text=SHREYASHI%20SRIVASTAVA&fontSize=50&fontAlignY=40&fontColor=4ECDC4&animation=fadeIn&height=150" alt="Header" />
+<img src="https://vercel.app" alt="Header" />
 
 ### 🚀 Computer Engineering @ NMIMS Mumbai
 **Backend & Security Engineer | Published Researcher | Indie Game Dev**
@@ -26,12 +26,12 @@
 <table width="100%">
   <tr>
     <td width="50%" align="center">
-      <h3>🛡️ Watchtower</h3>
+      <h3>🛡️ <a href="https://github.com">Watchtower</a></h3>
       <p>Async log ingestion pipeline & <b>Wazuh SIEM</b> detection engine with custom MITRE ATT&CK rules</p>
       <code>Python</code> • <code>FastAPI</code> • <code>PostgreSQL</code> • <code>Docker</code>
     </td>
     <td width="50%" align="center">
-      <h3>⚡ Verdict</h3>
+      <h3>⚡ <a href="https://github.com">Verdict</a></h3>
       <p>Async <b>IOC enrichment</b> & incident triage API with SPF/DKIM/DMARC checks & SSRF hardening</p>
       <code>FastAPI</code> • <code>Redis</code> • <code>AsyncIO</code> • <code>Pytest</code>
     </td>
@@ -75,11 +75,11 @@
 ## 📫 Connect With Me
 
 <a href="mailto:shreyashi.s2005@gmail.com">
-  <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  <img src="https://shields.io" />
 </a>
 &nbsp;
-<a href="https://linkedin.com/in/shreyashi-srivastava-61443b31a">
-  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
+<a href="https://linkedin.com">
+  <img src="https://shields.io" />
 </a>
 &nbsp;
 <a href="https://itch.io">
@@ -89,10 +89,10 @@
 <br />
 <br />
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=4ECDC4&height=100&section=footer" />
+<img src="https://vercel.app" />
 
 <br />
 
-<img src="https://komarev.com/ghpvc/?username=shreyashi2609&style=for-the-badge&color=4ECDC4&label=PROFILE+VIEWS" alt="Profile Views" />
+<img src="https://komarev.com" alt="Profile Views" />
 
 </div>
