@@ -11,13 +11,23 @@
 
 **Languages & Databases**
 <br />
-<img src="https://skillicons.dev" />
+<img src="https://shields.io" />
+<img src="https://shields.io" />
+<img src="https://shields.io" />
+<img src="https://shields.io" />
+<img src="https://shields.io" />
+<img src="https://shields.io" />
 
 <br />
 
 **Backend, Security & DevOps**
 <br />
-<img src="https://skillicons.dev" />
+<img src="https://shields.io" />
+<img src="https://shields.io" />
+<img src="https://shields.io" />
+<img src="https://shields.io" />
+<img src="https://shields.io" />
+<img src="https://shields.io" />
 
 ---
 
@@ -26,24 +36,24 @@
 <table width="100%">
   <tr>
     <td width="50%" align="center">
-      <h3>🛡️ <a href="https://github.com">Watchtower</a></h3>
+      <h3>🛡️ <a href="https://github.com/shreyashi2609/watchtower">Watchtower</a></h3>
       <p>Async log ingestion pipeline & <b>Wazuh SIEM</b> detection engine with custom MITRE ATT&CK rules</p>
       <code>Python</code> • <code>FastAPI</code> • <code>PostgreSQL</code> • <code>Docker</code>
     </td>
     <td width="50%" align="center">
-      <h3>⚡ <a href="https://github.com">Verdict</a></h3>
+      <h3>⚡ <a href="https://github.com/shreyashi2609/verdict">Verdict</a></h3>
       <p>Async <b>IOC enrichment</b> & incident triage API with SPF/DKIM/DMARC checks & SSRF hardening</p>
       <code>FastAPI</code> • <code>Redis</code> • <code>AsyncIO</code> • <code>Pytest</code>
     </td>
   </tr>
   <tr>
     <td width="50%" align="center">
-      <h3>🏥 <a href="https://github.com">Arogya Map</a></h3>
+      <h3>🏥 <a href="https://github.com/shreyashi2609/Ayush-Terminology-Service">Arogya Map</a></h3>
       <p>MedTech microservice mapping 500+ AYUSH terms to ICD-11 via <b>FHIR</b> & ABHA OAuth 2.0</p>
       <code>Python</code> • <code>Docker</code> • <code>FHIR</code> • <code>OAuth 2.0</code>
     </td>
     <td width="50%" align="center">
-      <h3>🗿 <a href="https://itch.io">Statue</a></h3>
+      <h3>🗿 <a href="https://shreyashisrivastava.itch.io/statue">Statue</a></h3>
       <p>Independently designed, built, and published horror game on <b>itch.io</b></p>
       <code>Unity</code> • <code>C#</code> • <code>Game Design</code>
     </td>
